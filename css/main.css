@@ -1,0 +1,54 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ovo&display=swap');
+
+@font-face {
+  font-family: Tan-Nimbus;
+  src: url('../fonts/TAN-NIMBUS.otf');
+}
+@font-face {
+  font-family: Bobby-Jones-Condensed;
+  src: url('../fonts/Bobby-Jones-Condensed.otf');
+}
+
+body {
+    font-size: 1.4rem;
+}
+
+h1 {
+    font-family: "Tan-Nimbus", serif;
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-family: "Bobby-Jones-Condensed", sans-serif;
+    font-size: 3.25rem;
+}
+
+h3 {
+    font-family: "Bobby-Jones-Condensed", sans-serif;
+    font-size: 2.25;
+}
+
+p {
+    font-family: "Ovo", serif;
+}
+
+.main {
+    text-align: center;
+    margin: 0 15%;
+}
+
+.table-of-contents {
+    padding: 0;
+    margin: 0;
+}
+
+.table-of-contents li {
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+.table-of-contents li a {
+    color: black;
+}
